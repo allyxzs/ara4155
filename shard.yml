@@ -1,0 +1,10 @@
+name: ara4155
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Hygiene & Bathing Planner — Local planner for hygiene & bathing with routine, tasks, deadlines and on-device reminders (ARA 4155, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4155:
+    main: src/main.cr
